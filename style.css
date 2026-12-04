@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu {
+    background-color: #212529;
+    padding: 15px 8%;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+}
+
+.cabecalho {
+    background-color: #345478;
+    color: white;
+    padding: 40px 8%;
+}
+
+main {
+    flex: 1;
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+footer {
+    background-color: #212529;
+    color: white;
+    padding: 20px 8%;
+    font-size: 14px;
+}
+
+.row .btn {
+    margin-bottom: 8px;
+    width: 100%;
+}
